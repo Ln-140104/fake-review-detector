@@ -163,3 +163,6 @@ The extension currently calls `localhost:5000`. For a public release you need to
 | Myntra     | ✅ Supported |
 
 To add more sites, extend `SITE_CONFIGS` in `content.js` with the correct CSS selectors.
+
+##Setup
+Model weights: https://huggingface.co/LakshmiNarayanan04/fake-review-detector
