@@ -1,0 +1,53 @@
+/* styles.css – injected badge styles */
+
+.rg-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  margin-bottom: 8px;
+  user-select: none;
+  box-shadow: 0 1px 4px rgba(0,0,0,.12);
+}
+
+/* Fake review */
+.rg-badge--fake {
+  background: #fff1f0;
+  border: 1px solid #ffa39e;
+  color: #cf1322;
+}
+
+/* Genuine review */
+.rg-badge--genuine {
+  background: #f6ffed;
+  border: 1px solid #b7eb8f;
+  color: #389e0d;
+}
+
+/* Loading state */
+.rg-badge--loading {
+  background: #f5f5f5;
+  border: 1px solid #d9d9d9;
+  color: #888;
+  animation: rg-pulse 1.2s infinite;
+}
+
+.rg-badge__icon  { font-size: 14px; }
+.rg-badge__label { font-weight: 700; }
+.rg-badge__conf  {
+  font-size: 11px;
+  opacity: .75;
+  font-weight: 400;
+  border-left: 1px solid currentColor;
+  padding-left: 6px;
+  margin-left: 2px;
+}
+
+@keyframes rg-pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: .5; }
+}
